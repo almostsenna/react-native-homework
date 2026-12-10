@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Моє місто",
+    "slug": "my-city",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "my-city",
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Мій профіль",
+    "slug": "my-profile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "my-profile",
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
