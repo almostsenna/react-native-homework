@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+*.tsbuildinfo
+expo-env.d.ts
+.env*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+credentials.json
+.convex/
+android/
+ios/
+.DS_Store

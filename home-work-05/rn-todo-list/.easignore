@@ -1,0 +1,15 @@
+.git/
+node_modules/
+.expo/
+dist/
+*.tsbuildinfo
+.env*
+*.keystore
+*.jks
+*.p12
+credentials.json
+.convex/
+android/
+ios/
+tests/
+docs/

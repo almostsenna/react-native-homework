@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Todo App",
+    "slug": "rn-todo-list",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "scheme": "rntodolist",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/images/icon.png",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundColor": "#5640CC"
+      }
+    },
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ]
+  }
+}
