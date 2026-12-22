@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Список завдань",
+    "slug": "rn-todo-list",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rn-todo-list",
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
